@@ -16,6 +16,7 @@
 * A user gets the message if the field is empty ("Password is required").
 * Minimum number of characters is 6. A user gets the message if the field contains fewer characters ("Password must have at least 6 characters").
 * Maximum number of characters is 16. A user gets the message if the field contains more characters ("Password can not have more than 16 characters").
+* Password must contain both at least one upper- and at least one lower-case character, one number and one special case character
 
 
 # Сonfirmition password field is required.
